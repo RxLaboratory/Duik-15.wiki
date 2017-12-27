@@ -35,6 +35,7 @@ Constraint layers and properties to other layers and properties
 
 - [x] Lots of UI improvements
 - [x] *Spatial Interpolations*: Auto-fix spatial interpolations.
+- [x] *Keyframe selection tool* to easily batch select keyframes by type or by layers.
 - [ ] *Copy/Paste animation*: Option to offset values when pasting.
 
 ## Smooth!
