@@ -2,6 +2,7 @@
 
 ## New
 
+- *Keyframe selection* tool (in the animation tab)
 - Re-implemented tools from Duik 15: *Rename*, *Search and replace*, *Measure*.
 
 ## Improvements
