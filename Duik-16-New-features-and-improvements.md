@@ -1,0 +1,56 @@
+The box is checked when the feature has already been implemented.
+This list is not complete yet, it will be updated regularly with the ongoing development of Duik 16.
+
+#  NEW FEATURES
+
+## GENERAL
+
+- [x] Settings in a file (can be synced with any provider like Dropbox)
+- [x] Notes saved in a separate file (can be synced with any provider like Dropbox)
+- [x] Brand new UI. Smaller, more beautiful. Work quickier.
+
+## RIGGING
+
+- [x] Structures, a whole new rigging process and improved user experience
+
+### Constraints
+Constraint layers and properties to other layers and properties
+
+- [x] *Position constraint*: the layer will translate with other layer(s)
+- [x] *Orientation constraint*: the layer will rotate with other layer(s)
+- [x] *Path constraint* (*CC2018* only): the layer will follow a bezier path (which can be animated itself)
+- [x] *Parent link*: animate parent linking, with a percentage, link to as many layers as you wish, blend parent transformations
+- [x] *Attachment*: Attach a layer to several other layers, with a precentage. Works a bit like sinning in 3D softwares (and parent linking, except the weights can be normalized but not animated, and the effect is quickier to compute)
+- [x] *Bones*: Ability to create bones on puppet pins, but also any other spatial property, and on shapes too (*CC2018* only).
+- [x] *Connector*: Connect almost any type of property, using the value or the velocity, to control any other properties.
+
+## AUTOMATIONS
+
+- [x] *Randomize tool*: Randomize layer indices (move them in the stack)
+- [x] *Paint rig*: Interpolation for diameter and color through the strokes.
+
+### Effector
+
+- [x] Control properties with a spatial effector
+
+## ANIMATION
+
+- [x] Lots of UI improvements
+- [x] *Spatial Interpolations*: Auto-fix spatial interpolations.
+- [ ] *Copy/Paste animation*: Option to offset values when pasting.
+
+### Smooth!
+
+- [x] Smooth animations with a smart interpolation algorithm which sets better auto-bezier interpolations
+
+### Motion trails (*CC2018* only)
+
+- [x] Easily display the trajectory of any layer in the composition, and add a trail following (or leading) it
+
+### X-Sheet
+
+- [x] New animation exposure controls.
+
+## TOOLS
+
+- [x] *Search and replace*: Ability to replace text in text layers too.
