@@ -2,7 +2,7 @@
 
 ## New
 
-- *Keyframe selection* tool (in the animation tab)
+- *Keyframe selection* tool (in the animation tab) to easily batch select keyframes by type or by layers.
 - Re-implemented tools from Duik 15: *Rename*, *Search and replace*, *Measure*.
 
 ## Improvements
