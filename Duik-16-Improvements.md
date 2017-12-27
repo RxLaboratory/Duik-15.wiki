@@ -9,6 +9,7 @@
 - [x] IK creation greatly simplified (auto-detection of the controller, the goal, etc.)
 - [x] More IK options on the controller, stability improved
 - [x] No more "Zero" layer on IK with Shape layers
+- [x] The *Morpher* is removed, replaced by the new *Connector* tool
 
 # AUTOMATIONS
 
