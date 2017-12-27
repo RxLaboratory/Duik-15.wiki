@@ -7,6 +7,7 @@
 ## Improvements
 
 - Simplification of the usage of the *slider*, *2D slider* and *angle* controllers: the effect on the layer has been simplified and some explanations added; a keyframe is automatically added on the right property.
+- Several UI adjustments
 
 # 0.0-Alpha-1
 
