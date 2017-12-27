@@ -1,4 +1,4 @@
-# 0.1-Alpha-2
+# 0.0-Alpha-2
 
 ## New
 
@@ -8,6 +8,6 @@
 
 - Simplification of the usage of the *slider*, *2D slider* and *angle* controllers: the effect on the layer has been simplified and some explanations added; a keyframe is automatically added on the right property.
 
-# 0.1-Alpha-1
+# 0.0-Alpha-1
 
 Initial Release
