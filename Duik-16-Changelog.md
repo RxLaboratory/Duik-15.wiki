@@ -1,0 +1,13 @@
+# 0.1-Alpha-2
+
+## New
+
+- Re-implemented tools from Duik 15: *Rename*, *Search and replace*, *Measure*.
+
+## Improvements
+
+- Simplification of the usage of the *slider*, *2D slider* and *angle* controllers: the effect on the layer has been simplified and some explanations added; a keyframe is automatically added on the right property.
+
+# 0.1-Alpha-1
+
+Initial Release
