@@ -6,10 +6,13 @@ This list is not complete yet, it will be updated regularly with the ongoing dev
 - [x] Settings in a file (can be synced with any provider like Dropbox)
 - [x] Notes saved in a separate file (can be synced with any provider like Dropbox)
 - [x] Brand new UI. Smaller, more beautiful. Work quickier.
+- [ ] Auto-Updater for Duik (automatically donwnloads and installs Duik)
+- [ ] Anchor points manager (move and align anchor points)
 
 # RIGGING
 
 - [x] Structures, a whole new rigging process and improved user experience
+- [ ] Re-written Autorig, even more versatile and easy to use
 
 ## Constraints
 Constraint layers and properties to other layers and properties
@@ -42,6 +45,12 @@ Constraint layers and properties to other layers and properties
 - [x] *Spatial Interpolations*: Auto-fix spatial interpolations.
 - [x] *Keyframe selection tool* to easily batch select keyframes by type or by layers.
 - [ ] *Copy/Paste animation*: Option to offset values when pasting.
+- [ ] *Copy/Paste animation*: Mirror keyframes when pasting
+- [ ] IK/FK snap and switch
+
+## Animation & Rig library
+
+- [ ] Easily save and load animations and rigs from and to multiple layers.
 
 ## Smooth!
 
@@ -59,6 +68,10 @@ Constraint layers and properties to other layers and properties
 
 - [ ] Smart tools to clean your keyframes (remove uneeded keyframes, fix interpolations...)
 
+## Animation blender
+
+- [ ] Loop and blend several animations using events (markers)
+
 # TOOLS
 
 - [x] *Search and replace*: Ability to replace text in text layers too.
@@ -66,3 +79,4 @@ Constraint layers and properties to other layers and properties
 # I/O
 
 - [ ] Import CSV from [Krita](https://krita.org) animation
+- [ ] Export and import rigs in JSON
