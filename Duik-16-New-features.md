@@ -21,6 +21,7 @@ Constraint layers and properties to other layers and properties
 - [x] *Attachment*: Attach a layer to several other layers, with a precentage. Works a bit like sinning in 3D softwares (and parent linking, except the weights can be normalized but not animated, and the effect is quickier to compute)
 - [x] *Bones*: Ability to create bones on puppet pins, but also any other spatial property, and on shapes too (*CC2018* only).
 - [x] *Connector*: Connect almost any type of property, using the value or the velocity, to control any other properties. This new tool replaces the *Morpher* tool from older versions of Duik.
+- [ ] Expression library. Easily save, edit and apply your expressions.
 
 # AUTOMATIONS
 
@@ -30,6 +31,10 @@ Constraint layers and properties to other layers and properties
 ## Effector
 
 - [x] Control properties with a spatial effector
+
+## Procedural animation
+
+- [ ] Animate without keyframes, with easy parameters! The first one will be a walk cycle, followed by run cycles, and other animations.
 
 # ANIMATION
 
@@ -49,6 +54,10 @@ Constraint layers and properties to other layers and properties
 ## X-Sheet
 
 - [x] New animation exposure controls.
+
+## Keyframe cleaner
+
+- [ ] Smart tools to clean your keyframes (remove uneeded keyframes, fix interpolations...)
 
 # TOOLS
 
