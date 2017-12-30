@@ -53,3 +53,7 @@ Constraint layers and properties to other layers and properties
 # TOOLS
 
 - [x] *Search and replace*: Ability to replace text in text layers too.
+
+# I/O
+
+- [ ] Import CSV from [Krita](https://krita.org) animation
