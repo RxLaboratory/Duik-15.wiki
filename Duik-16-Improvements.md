@@ -1,5 +1,9 @@
 *The box is checked when the feature has already been implemented. This list is not complete yet, it will be updated regularly with the ongoing development of Duik 16.*
 
+# GENERAL
+
+- [ ] Set default labels for Structures, Controllers, Bones...
+
 # RIGGING
 
 - [x] Better controllers, with controls for display in the effects
@@ -10,11 +14,13 @@
 - [x] More IK options on the controller, stability improved
 - [x] No more "Zero" layer on IK with Shape layers
 - [x] The *Morpher* is removed, replaced by the new *Connector* tool
+- [ ] All rig tools can be scaled and flipped
 
 # AUTOMATIONS
 
 - [x] Removed *Path follow* (it's in the geometry options of the AE layers)
 - [x] Removed *Lens* (deserves its own script)
+- [ ] Posterize time option on all compatible automations
 
 ## List
 
@@ -54,6 +60,8 @@
 
 # ANIMATION 
 
+- [ ] Ability to add keyframes on all animated properties, not only selected properties
+
 ## Interpolations
 
 - [x] Separated in and out velocities
@@ -71,3 +79,7 @@
 # TOOLS
 
 - [x] *Rename* and *Search and Replace*: faster expressions update, performance improvements.
+
+# I/O
+
+- [ ] Export to Audition: handles audio levels (and maybe other audio effects)
