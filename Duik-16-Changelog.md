@@ -1,8 +1,13 @@
 # 0.0-Alpha-3
 
+### New
+
+- *Connector* able to connect to "fake" layer sequences using layer opacities (very powerful tool)
+
 ### Improvements
 
 - Small UX improvement (clicking on the tab buttons sets the default panel - closes the current tool - for the tab)
+- *Connector* UX/UI small improvements
 
 ### Bugfixes
 
