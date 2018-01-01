@@ -1,6 +1,6 @@
 # 0.0-Alpha-3
 
-## Bugfixes
+### Bugfixes
 
 - *Effector* now works when re-using an existing controller layer.
 - *Randomize* for properties and keyframes
@@ -8,12 +8,12 @@
 
 # 0.0-Alpha-2
 
-## New
+### New
 
 - *Keyframe selection* tool (in the animation tab) to easily batch select keyframes by type or by layers.
 - Re-implemented tools from Duik 15: *Rename*, *Search and replace*, *Measure*.
 
-## Improvements
+### Improvements
 
 - Simplification of the usage of the *slider*, *2D slider* and *angle* controllers: the effect on the layer has been simplified and some explanations added; a keyframe is automatically added on the right property.
 - Several UI adjustments
