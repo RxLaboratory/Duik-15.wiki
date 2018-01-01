@@ -14,7 +14,7 @@ This list is not complete yet, it will be updated regularly with the ongoing dev
 - [x] Structures, a whole new rigging process and improved user experience
 - [ ] Re-written Autorig, even more versatile and easy to use
 
-## Constraints
+### Constraints
 Constraint layers and properties to other layers and properties
 
 - [x] *Position constraint*: the layer will translate with other layer(s)
