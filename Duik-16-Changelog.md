@@ -1,5 +1,9 @@
 # 0.0-Alpha-3
 
+### Improvements
+
+- Small UX improvements (clicking on the tab buttons sets the default panel (closes the current tool) for the tab)
+
 ### Bugfixes
 
 - *Effector* now works when re-using an existing controller layer.
