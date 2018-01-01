@@ -2,7 +2,7 @@
 
 ### Improvements
 
-- Small UX improvements (clicking on the tab buttons sets the default panel (closes the current tool) for the tab)
+- Small UX improvements (clicking on the tab buttons sets the default panel - closes the current tool - for the tab)
 
 ### Bugfixes
 
