@@ -1,3 +1,11 @@
+# 0.0-Alpha-3
+
+## Bugfixes
+
+- *Effector* now works when re-using an existing controller layer.
+- *Randomize* for properties and keyframes
+- *Connector* when connecting a parent with an expression.
+
 # 0.0-Alpha-2
 
 ## New
