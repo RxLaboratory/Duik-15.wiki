@@ -31,11 +31,11 @@ Constraint layers and properties to other layers and properties
 - [x] *Randomize tool*: Randomize layer indices (move them in the stack)
 - [x] *Paint rig*: Interpolation for diameter and color through the strokes.
 
-## Effector
+### Effector
 
 - [x] Control properties with a spatial effector
 
-## Procedural animation
+### Procedural animation
 
 - [ ] Animate without keyframes, with easy parameters! The first one will be a walk cycle, followed by run cycles, and other animations.
 
@@ -48,27 +48,27 @@ Constraint layers and properties to other layers and properties
 - [ ] *Copy/Paste animation*: Mirror keyframes when pasting
 - [ ] IK/FK snap and switch
 
-## Animation & Rig library
+### Animation & Rig library
 
 - [ ] Easily save and load animations and rigs from and to multiple layers.
 
-## Smooth!
+### Smooth!
 
 - [x] Smooth animations with a smart interpolation algorithm which sets better auto-bezier interpolations
 
-## Motion trails (*CC2018* only)
+### Motion trails (*CC2018* only)
 
 - [x] Easily display the trajectory of any layer in the composition, and add a trail following (or leading) it
 
-## X-Sheet
+### X-Sheet
 
 - [x] New animation exposure controls.
 
-## Keyframe cleaner
+### Keyframe cleaner
 
 - [ ] Smart tools to clean your keyframes (remove uneeded keyframes, fix interpolations...)
 
-## Animation blender
+### Animation blender
 
 - [ ] Loop and blend several animations using events (markers)
 
