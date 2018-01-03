@@ -6,8 +6,9 @@
 
 ### Improvements
 
-- Small UX improvement (clicking on the tab buttons sets the default panel - closes the current tool - for the tab)
+- UX: (clicking on the tab buttons sets the default panel - closes the current tool - for the tab)
 - *Connector* UX/UI small improvements
+- UI: Improved animation panel (separated keyframe tools and animation tools)
 
 ### Bugfixes
 
