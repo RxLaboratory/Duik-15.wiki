@@ -2,6 +2,7 @@
 
 ### New
 
+- Animation *Kleaner* to clean the keyframes. Includes the *Smart interpolations* and *Spatial Interpolations* tools from previous Alpha versions.
 - *Connector* able to connect to "fake" layer sequences using layer opacities (very powerful tool)
 
 ### Improvements
