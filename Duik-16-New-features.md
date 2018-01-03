@@ -42,19 +42,22 @@ Constraint layers and properties to other layers and properties
 # ANIMATION
 
 - [x] Lots of UI improvements
-- [x] *Spatial Interpolations*: Auto-fix spatial interpolations.
 - [x] *Keyframe selection tool* to easily batch select keyframes by type or by layers.
 - [ ] *Copy/Paste animation*: Option to offset values when pasting.
 - [ ] *Copy/Paste animation*: Mirror keyframes when pasting
 - [ ] IK/FK snap and switch
 
+### Kleaner (Keyframe cleaner)
+
+*Smart tool to clean your keyframes (remove uneeded keyframes, fix interpolations...)*
+
+- [x] Remove unneeded keyframes
+- [x] Smooth animations with a smart interpolation algorithm which sets better auto-bezier interpolations
+- [x] Spatial Interpolations: Auto-fix spatial interpolations.
+
 ### Animation & Rig library
 
 - [ ] Easily save and load animations and rigs from and to multiple layers.
-
-### Smooth!
-
-- [x] Smooth animations with a smart interpolation algorithm which sets better auto-bezier interpolations
 
 ### Motion trails (*CC2018* only)
 
@@ -63,10 +66,6 @@ Constraint layers and properties to other layers and properties
 ### X-Sheet
 
 - [x] New animation exposure controls.
-
-### Keyframe cleaner
-
-- [ ] Smart tools to clean your keyframes (remove uneeded keyframes, fix interpolations...)
 
 ### Animation blender
 
