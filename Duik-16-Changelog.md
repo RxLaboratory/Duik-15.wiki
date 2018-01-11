@@ -10,12 +10,16 @@
 - UX: (clicking on the tab buttons sets the default panel - closes the current tool - for the tab)
 - *Connector* UX/UI small improvements
 - UI: Improved animation panel (separated keyframe tools and animation tools)
+- Better naming conventions for controllers, bones, structures...
 
 ### Bugfixes
 
 - *Effector* now works when re-using an existing controller layer.
 - *Randomize* for properties and keyframes
 - *Connector* when connecting a parent with an expression.
+- *Connector* when connecting shapes and other unusual properties.
+- *IK* when the root has a parent
+- *Bones* on shapes with CC2018
 
 # 0.0-Alpha-2
 
