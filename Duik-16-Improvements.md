@@ -3,8 +3,8 @@
 # GENERAL
 
 - [ ] Set default labels for Structures, Controllers, Bones...
-- [ ] Better auto-naming for layers and other items
-- [ ] Improved stability of the expressions, and the whole script itself
+- [x] Better auto-naming for layers and other items
+- [x] Improved stability of the expressions, and the whole script itself
 
 # RIGGING
 
