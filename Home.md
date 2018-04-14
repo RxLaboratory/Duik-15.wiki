@@ -1,10 +1,20 @@
-Welcome to the Duik wiki!
+# Duik
+Rigging and animation toolset for After Effects
 
-#### If you want to discover what's new between the previous versions of Duik and the current Duik 16, see:
+## Important Notice
 
-- [Duik 16 New Features](https://github.com/Rainbox-dev/Duik/wiki/Duik-16-New-features)
-- [Duik 16 Improvements](https://github.com/Rainbox-dev/Duik/wiki/Duik-16-Improvements)
+**As of february 2018 and the 16th version of Duik the project has been merged to [DuAEF - The Duduf After Effects Framework](https://github.com/Rainbox-dev/DuAEF/)**
+This repository contains only older files concerning Duik 15 (and previous versions), and may eventually be deleted.
 
-#### If you're already testing/using Duik 16 and want to know what's been added and changed in the latest version, see:
+### Users
 
-- [Duik 16 Changelog](https://github.com/Rainbox-dev/Duik/wiki/Duik-16-Changelog)
+**Do not download Duik here, you'll only get an old and un-supported version.**
+Please, do not post any new issue here, but go to the [DuAEF project](https://github.com/Rainbox-dev/DuAEF/) to post issues there.
+
+### Team
+
+You can safely remove any clone of this repository and now clone (and commit to) the [DuAEF](https://github.com/Rainbox-dev/DuAEF/) repo to continue working with Duik.
+
+### Other developpers / Forks
+
+Of course, anyone who has forked this repository is free to continue to use their own repo as they wish, but if you want to be able to pull changes made to Duik after february 2018, you should (also) fork the DuAEF repository and get Duik there.
